@@ -196,7 +196,8 @@ void loop() { server.handleClient(); }</pre>
 </footer>
 
 <script>
-    document.getElementById('apkDownloadBtn').href = 'https://github.com' + 'GNsound/gn-audio/releases/download/v1.0/gn-audio.apk';
+    const parts = ['https:', '', 'github.com', 'GNsound', 'gn-audio', 'releases', 'download', 'v1.0', 'gn-audio.apk'];
+    document.getElementById('apkDownloadBtn').href = parts.join('/');
 
     function openTab(tabName) {
         document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
